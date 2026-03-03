@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FAFAFA">
+
+    <TextView
+        android:id="@+id/tv_adct_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:text="正在获取日期..."
+        android:textColor="#3F51B5"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:background="?attr/selectableItemBackground"
+        android:drawableEnd="@android:drawable/ic_menu_today"/>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="请回顾过去 7 天的情况评分：" android:layout_marginBottom="16dp" android:textColor="#666"/>
+
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp" app:cardCornerRadius="8dp" app:cardElevation="2dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1. 湿疹症状（瘙痒、干燥、皮疹）的严重程度？" android:textColor="#333" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+                    <RadioGroup android:id="@+id/rg_q1" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="无/极轻 (0)"/>
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="轻度 (1)"/>
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="中度 (2)"/>
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="重度 (3)"/>
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="极重度 (4)"/>
+                    </RadioGroup>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp" app:cardCornerRadius="8dp" app:cardElevation="2dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2. 有多少天因湿疹出现剧烈瘙痒？" android:textColor="#333" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+                    <RadioGroup android:id="@+id/rg_q2" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0天 (0)"/>
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1-2天 (1)"/>
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="3-4天 (2)"/>
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="5-6天 (3)"/>
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="每天 (4)"/>
+                    </RadioGroup>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp" app:cardCornerRadius="8dp" app:cardElevation="2dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="3. 湿疹对你造成的困扰程度如何？" android:textColor="#333" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+                    <RadioGroup android:id="@+id/rg_q3" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="完全不困扰 (0)"/>
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="轻微 (1)"/>
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="中度 (2)"/>
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="非常困扰 (3)"/>
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="极其困扰 (4)"/>
+                    </RadioGroup>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp" app:cardCornerRadius="8dp" app:cardElevation="2dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="4. 有多少个晚上因湿疹难以入睡或半夜醒来？" android:textColor="#333" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+                    <RadioGroup android:id="@+id/rg_q4" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0晚 (0)"/>
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1-2晚 (1)"/>
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="3-4晚 (2)"/>
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="5-6晚 (3)"/>
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="每晚 (4)"/>
+                    </RadioGroup>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp" app:cardCornerRadius="8dp" app:cardElevation="2dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="5. 湿疹在多大程度上影响了你的日常活动？" android:textColor="#333" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+                    <RadioGroup android:id="@+id/rg_q5" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="完全没有 (0)"/>
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="轻微影响 (1)"/>
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="中度影响 (2)"/>
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="严重影响 (3)"/>
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="无法进行活动 (4)"/>
+                    </RadioGroup>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp" app:cardCornerRadius="8dp" app:cardElevation="2dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="6. 湿疹在多大程度上影响了你的心情或情绪？" android:textColor="#333" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+                    <RadioGroup android:id="@+id/rg_q6" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="完全没有 (0)"/>
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="轻微影响 (1)"/>
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="中度影响 (2)"/>
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="严重影响 (3)"/>
+                        <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="极其严重影响 (4)"/>
+                    </RadioGroup>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btn_save_adct"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_margin="16dp"
+        android:backgroundTint="#E91E63"
+        android:text="提交 ADCT 评估"
+        android:textColor="@android:color/white"
+        android:textSize="18sp" />
+</LinearLayout>
